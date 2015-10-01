@@ -8,4 +8,4 @@ Crear un metodo que nos devuelva el nombre y el apellido, separado por un espaci
 Se debe llamar al metodo de esta forma: user.fullNameCapitals()
 Realizar su test!
 
-**Mejora 07: **
+**Mejora 07 **
