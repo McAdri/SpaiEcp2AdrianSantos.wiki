@@ -14,7 +14,7 @@ Realizar su test!
 **Mejora 04: Set**   
 Crear dos metodos que nos modifiquen los parametros del objeto Point
 
-* No recibe int
+* Recibe int
 * Devuelve nada
 
 Se debe llamar al metodo de esta forma: pt.setX(1) y pt.setY(2)  
