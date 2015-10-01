@@ -4,7 +4,7 @@ Existen dos ramas: master y develop. Cada ticket se realizara usando como base l
 
 **Tareas para cada clase**
 
-* [Fraction](https://github.com/McAdri/SpaiEcp2AdrianSantos/wiki/Fraction)
+* [DecimalCollection](https://github.com/McAdri/SpaiEcp2AdrianSantos/wiki/DecimalCollection)
 * [Point](https://github.com/McAdri/SpaiEcp2AdrianSantos/wiki/Point)
 * [User](https://github.com/McAdri/SpaiEcp2AdrianSantos/wiki/User)
-* [DecimalCollection](https://github.com/McAdri/SpaiEcp2AdrianSantos/wiki/DecimalCollection)
+* [Fraction](https://github.com/McAdri/SpaiEcp2AdrianSantos/wiki/Fraction)
