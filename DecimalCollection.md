@@ -4,7 +4,8 @@
 Crear un método que nos devuelva el menor elemento de la lista
 
 * No recibe nada
-* Devuelve un double.
+* Devuelve un double
+
 Se llamará de esta forma: collection.lower()
 Realizar su test!
 
