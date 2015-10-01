@@ -1,6 +1,7 @@
 **Tareas para la clase DecimalCollection**
 
 **Mejora 08: Devuelve el menor número**
+
 Crear un método que nos devuelva el menor elemento de la lista
 
 * No recibe nada
