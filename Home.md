@@ -4,7 +4,7 @@ Existen dos ramas: master y develop. Cada ticket se realizara usando como base l
 
 **Tareas para cada clase**
 
+* Fraction
 * Point
 * User
 * DecimalCollection
-* Fraction
